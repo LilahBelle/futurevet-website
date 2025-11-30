@@ -1,0 +1,159 @@
+!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>FutureVet Pet Care</title>
+
+  <style>
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      margin: 0;
+
+      padding: 0;
+
+      background: #f7f7f7;
+
+      color: #333;
+
+    }
+
+    header {
+
+      background: #5cc4b8;
+
+      padding: 20px;
+
+      text-align: center;
+
+      color: white;
+
+    }
+
+    .section {
+
+      padding: 30px;
+
+      max-width: 900px;
+
+      margin: auto;
+
+    }
+
+    h2 {
+
+      color: #3ba090;
+
+    }
+
+    .services-list {
+
+      background: white;
+
+      padding: 20px;
+
+      border-radius: 12px;
+
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+    }
+
+    .contact-box {
+
+      background: #eafffa;
+
+      padding: 20px;
+
+      border-radius: 12px;
+
+      margin-top: 20px;
+
+      border: 1px solid #b8eee6;
+
+    }
+
+    footer {
+
+      background: #5cc4b8;
+
+      text-align: center;
+
+      padding: 20px;
+
+      color: white;
+
+      margin-top: 40px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>FutureVet Pet Care 🐾</h1>
+
+    <p>Your trusted local pet care service in Irvine, run by a future veterinarian.</p>
+
+  </header>
+
+  <div class="section">
+
+    <h2>About Me</h2>
+
+    <p>Hi! I'm a 16-year-old aspiring veterinarian offering safe, reliable, and affordable pet care. I have experience with dogs, cats, rabbits, guinea pigs, and reptiles. My goal is to provide loving care while building my veterinary future!</p>
+
+  </div>
+
+  <div class="section services-list">
+
+    <h2>Services & Prices</h2>
+
+    <ul>
+
+      <li>Pet Sitting (30 min): $25</li>
+
+      <li>Dog Walking (30 min): $15</li>
+
+      <li>Enrichment Session (45–60 min): $20–$30</li>
+
+      <li>Small Animal Care: $20–$45</li>
+
+      <li>Weekly Packages: $45–$110</li>
+
+    </ul>
+
+  </div>
+
+  <div class="section contact-box">
+
+    <h2>Book a Visit</h2>
+
+    <p>DM me on Instagram or send an email!</p>
+
+    <p><strong>Instagram:</strong> @FutureVetPetCare</p>
+
+    <p><strong>Email:</strong> futurevetcare@example.com</p>
+
+  </div>
+
+  <footer>
+
+    <p>FutureVet Pet Care © 2025</p>
+
+  </footer>
+
+</body>
+
+</html>
